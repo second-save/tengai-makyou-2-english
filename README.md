@@ -1,4 +1,4 @@
-# Far East of Eden II: Manjimaru — English Translation v1.1.1
+# Far East of Eden II: Manjimaru — English Translation v1.1.2
 
 An English translation patch for **Tengai Makyou II: Manji Maru**, Hudson's
 2005 Nintendo DS remake of the 1992 PC Engine CD classic. It was never
@@ -9,13 +9,13 @@ released in English, until now.
 ## Download
 
 Get the zip from the
-[v1.1.1 release](https://github.com/second-save/tengai-makyou-2-english/releases/tag/v1.1.1). It contains the BPS patch and a
+[v1.1.2 release](https://github.com/second-save/tengai-makyou-2-english/releases/tag/v1.1.2). It contains the BPS patch and a
 README. The game is not included: patch your own dump of the Japanese ROM.
 
 | | Size | CRC32 | SHA-1 |
 |---|---|---|---|
 | Japanese ROM (input) | 134,217,728 | `0DF79A80` | `0717fcc412af42c2b1d7ac9178974e1259fb7c63` |
-| English ROM (output) | 136,634,280 | `C1FE3254` | `57d14b83bddebb181f2da338521c9da109d20777` |
+| English ROM (output) | 136,635,292 | `28D1340F` | `6c76856d3db360e7aeedec912aa2d2051f6b2072` |
 
 Apply with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/),
 Flips or MultiPatch.
@@ -25,7 +25,16 @@ conversations (sudden poison, deaths, revivals, level jumps). v1.0.1 and later
 fix this, but can't repair a save that was already damaged. Patch the original
 Japanese ROM, not an older English ROM.
 
-## What's new in v1.1.1
+## What's new in v1.1.2
+
+- Fixed: overlapping text in cutscenes where a character's line ran on into
+  the next one, like Kikugoro and Kabuki Danjuro arguing over who is the
+  dandiest man in Jipang, the Hakoniwa Castle boss, Hoteimaru, the Holy
+  Sword scenes and the Awaji Island attack (39 scenes).
+- Line breaks at about 450 other message joins (inns, shops, NPCs) now
+  follow the Japanese script. This shouldn't change how they look.
+
+## What was new in v1.1.1
 
 - Fixed: the game froze when you chose CANNON in a battle on the ship.
 

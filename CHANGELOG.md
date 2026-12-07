@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.2 — 2026-12-07
+
+- Fixed overlapping text where a message continued on the same line as the
+  previous one. The Japanese script starts a new line or page at those
+  points; the English had lost the break, so two lines were drawn over each
+  other. 39 cutscenes fixed, including Kikugoro and Danjuro's "dandiest man
+  in Jipang" argument and the Hakoniwa Castle boss.
+- About 450 more message joins (inns, shops, NPCs) copy the Japanese line
+  breaks. No visible change is expected there.
+
 ## v1.1.1 — 2026-11-25
 
 - Fixed a freeze when choosing CANNON in a ship battle. The ship weapon
