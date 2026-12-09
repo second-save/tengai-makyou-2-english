@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.3 — 2026-12-09
+
+- Fixed: in Negoro's Tomb (Ise), the katakana password table lines up with
+  the cursor again (the right half and the blank slots had slid left).
+- The table's bottom-row buttons are translated: → (advance), ← (back),
+  OK (set).
+
 ## v1.1.2 — 2026-12-07
 
 - Fixed overlapping text where a message continued on the same line as the
